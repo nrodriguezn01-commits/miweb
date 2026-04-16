@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SmartWash Pro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+/* MENÚ */
+nav {
+    width: 200px;
+    height: 100vh;
+    background-color: #111;
+    position: fixed;
+}
+
+nav a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #444;
+}
+
+/* CONTENIDO */
+main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* CABECERA */
+header {
+    background-image: url("https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=1200");
+    height: 300px;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+header h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* BOTÓN */
+button {
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* GALERÍA */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+}
+
+/* FORMULARIO */
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#caracteristicas">Características</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+
+<header id="inicio">
+<h1>SmartWash Pro</h1>
+</header>
+
+<section id="caracteristicas">
+<h2>Lavadora inteligente</h2>
+<p>Controla tu lavadora desde el móvil, ahorra energía y programa lavados automáticos.</p>
+<button onclick="window.location.href='#contacto'">Solicitar información</button>
+</section>
+
+<section id="galeria">
+<h2>Galería del producto</h2>
+<div class="gallery">
+<img src="file:///var/home/linex/Escritorio/Smart_Washing_Machine_A_modern_white_washing_machine_with_a_dark_glass_tAnAyowf.png
+">
+<img src="file:///var/home/linex/Escritorio/Smart_Washing_Machine_KEJ4MAzD.png
+
+">
+<img src="file:///var/home/linex/Escritorio/Smart_Washing_Machine_A_modern_washing_machines_digital_display_shows_zxgwEg_7.png
+">
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<form>
+<input type="text" placeholder="Nombre">
+<input type="email" placeholder="Email">
+<textarea placeholder="Mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Smart Home - Electrodomésticos inteligentes</p>
+</footer>
+
+</body>
+</html>
